@@ -8,18 +8,18 @@
 
 **MicaAlt**
 
-![image-20260521220930993](C:\Users\xihao\AppData\Roaming\Typora\typora-user-images\image-20260521220930993.png)
+![image-20260521220930993](screenshots/image-20260521220930993.png)
 **Mica**
 
-![image-20260521221048194](C:\Users\xihao\AppData\Roaming\Typora\typora-user-images\image-20260521221048194.png)
+![image-20260521221048194](screenshots/image-20260521221048194.png)
 
 **Acrylic**
 
-![image-20260521221154772](C:\Users\xihao\AppData\Roaming\Typora\typora-user-images\image-20260521221154772.png)
+![image-20260521221154772](screenshots/image-20260521221154772.png)
 
 **Dark**
 
-![image-20260521221249588](C:\Users\xihao\AppData\Roaming\Typora\typora-user-images\image-20260521221249588.png)
+![image-20260521221249588](screenshots/image-20260521221249588.png)
 
 ---
 
